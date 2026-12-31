@@ -1,0 +1,808 @@
+{
+  "_说明": "「目标兵种」页的完整清单：官方库 + 你的自定义文字，on=true 表示当时勾选。导入时按这份文件原样恢复勾选（先把全部置为未选，再照文件逐条打开），名字对不上的会以文字形式补进来。zh 是名字，en/family 可留空。",
+  "app": "舆图兵营侦察",
+  "ver": "0.4.1",
+  "saved": "2026-12-29 08:30:42",
+  "count_all": 114,
+  "count_on": 15,
+  "items": [
+    {
+      "zh": "古靈狙擊手",
+      "en": "Gemling Sniper",
+      "family": "古靈",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "古靈煉金術士",
+      "en": "Gemling Alchemist",
+      "family": "古靈",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "古靈宿主",
+      "en": "Gemling Host",
+      "family": "古靈",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "古靈中尉",
+      "en": "Gemling Lieutenant",
+      "family": "古靈",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "古靈法師",
+      "en": "Gemling Mage",
+      "family": "古靈",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "古靈戰士",
+      "en": "Gemling Militant",
+      "family": "古靈",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "古靈矛戈手",
+      "en": "Gemling Pikeman",
+      "family": "古靈",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "古靈持盾者",
+      "en": "Gemling Shieldbearer",
+      "family": "古靈",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "阿札克割喉者",
+      "en": "Azak Throatcutter",
+      "family": "阿札克",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "阿札克擲矛者",
+      "en": "Azak Spearthrower",
+      "family": "阿札克",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "阿札克重錘手",
+      "en": "Azak Mauler",
+      "family": "阿札克",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "阿札克薩滿",
+      "en": "Azak Shaman",
+      "family": "阿札克",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "阿札克野蠻人",
+      "en": "Azak Brute",
+      "family": "阿札克",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "阿札克穿軀者",
+      "en": "Azak Fleshstabber",
+      "family": "阿札克",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "阿札克持炬者",
+      "en": "Azak Torchbearer",
+      "family": "阿札克",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "阿札克懼靈",
+      "en": "Azak Stalker",
+      "family": "阿札克",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "迷失巨獸",
+      "en": "Lost Men Brute",
+      "family": "迷失",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "迷失狂熱者",
+      "en": "Lost Men Zealot",
+      "family": "迷失",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "迷失死靈法師",
+      "en": "Lost Men Necromancer",
+      "family": "迷失",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "迷失征服者",
+      "en": "Lost Men Subjugator",
+      "family": "迷失",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "巫者族裔",
+      "en": "Shaman Kin",
+      "family": "族裔",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "野性族裔",
+      "en": "Feral Kin",
+      "family": "族裔",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "戰鼓族裔",
+      "en": "Wardrum Kin",
+      "family": "族裔",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "持炬者族裔",
+      "en": "Torchbearer Kin",
+      "family": "族裔",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "曲牙族裔",
+      "en": "Tuskbearer Kin",
+      "family": "族裔",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "先祖戰士",
+      "en": "Ancestral Warrior",
+      "family": "先祖",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "先祖弓手",
+      "en": "Ancestral Archer",
+      "family": "先祖",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "先祖號角手",
+      "en": "Ancestral Hornbearer",
+      "family": "先祖",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "先祖引導者",
+      "en": "Ancestral Channeler",
+      "family": "先祖",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "先祖守護者",
+      "en": "Ancestral Guardian",
+      "family": "先祖",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "先祖斬顱者",
+      "en": "Ancestral Headtaker",
+      "family": "先祖",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "先祖玉獸",
+      "en": "Ancestral Jade Hulk",
+      "family": "先祖",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "先祖玉法師",
+      "en": "Ancestral Jadecaster",
+      "family": "先祖",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "先祖靈龜",
+      "en": "Ancestral Spirit Turtle",
+      "family": "先祖",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "先祖戰角",
+      "en": "Ancestral Warhorn",
+      "family": "先祖",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "四手巨獸",
+      "en": "Quadrilla",
+      "family": "野獸",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "夸德里拉中士",
+      "en": "Quadrilla Sergeant",
+      "family": "野獸",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "象龜",
+      "en": "Elephant Tortoise",
+      "family": "野獸",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "遠古艾茲麥人",
+      "en": "Ancient Ezomyte",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "鍛鐵長矛兵",
+      "en": "Iron Spearman",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "鍛鐵神槍手",
+      "en": "Iron Sharpshooter",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "鐵之大奇術師",
+      "en": "Iron Thaumaturgist",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "豔陽騎士",
+      "en": "Knight of the Sun",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "盲信六翼天使",
+      "en": "Seraph of Blind Devotion",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": true
+    },
+    {
+      "zh": "邪教射手",
+      "en": "Cultist Archer",
+      "family": "邪教",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "邪教女巫",
+      "en": "Cultist Witch",
+      "family": "邪教",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "塔薩里奧拖網者",
+      "en": "Tasalio Trawler",
+      "family": "卡魯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "血縛弓箭手",
+      "en": "",
+      "family": "族裔",
+      "src": "official",
+      "on": true
+    },
+    {
+      "zh": "法里登劍士",
+      "en": "Faridun Swordsman",
+      "family": "法里登",
+      "src": "official",
+      "on": true
+    },
+    {
+      "zh": "阿札克長矛鬥士",
+      "en": "",
+      "family": "阿札克",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "遭制服的巨獸",
+      "en": "",
+      "family": "巨獸",
+      "src": "official",
+      "on": true
+    },
+    {
+      "zh": "咒逐者長斧手",
+      "en": "",
+      "family": "血獸",
+      "src": "official",
+      "on": true
+    },
+    {
+      "zh": "咒逐者投毒者",
+      "en": "",
+      "family": "血獸",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "受難異端",
+      "en": "",
+      "family": "血獸",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "祖靈引路者",
+      "en": "",
+      "family": "祖靈",
+      "src": "official",
+      "on": true
+    },
+    {
+      "zh": "祖靈戰士",
+      "en": "",
+      "family": "祖靈",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "祖靈號角手",
+      "en": "",
+      "family": "祖靈",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "石像惡魔",
+      "en": "Gargoyle_Demon",
+      "family": "其他",
+      "src": "official",
+      "on": true
+    },
+    {
+      "zh": "冒險者",
+      "en": "",
+      "family": "自定义",
+      "src": "custom",
+      "on": true
+    },
+    {
+      "zh": "歐席頓苦工",
+      "en": "Drudge_Osseodon",
+      "family": "",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "刺脊死靈法師",
+      "en": "Spined_Necromancer",
+      "family": "",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "忠誠的弓箭手",
+      "en": "Faithful_Archer",
+      "family": "",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "正義的執斧者",
+      "en": "Righteous_Axewielder",
+      "family": "",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "黎明教團祭司",
+      "en": "Twilight_Order_Priest",
+      "family": "",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "黎明教團軍官",
+      "en": "Twilight_Order_Officer",
+      "family": "",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "黎明教團士兵",
+      "en": "Twilight_Order_Soldier",
+      "family": "",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "艾茲麥士兵",
+      "en": "Ezomyte_Soldier",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "艾茲麥冠軍",
+      "en": "Ezomyte_Champion",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "艾茲麥神射手",
+      "en": "Ezomyte_Sharpshooter",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "流浪騎士",
+      "en": "Hedge_Knight",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "皇家騎士",
+      "en": "Royal_Knight",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "艾茲麥長弓兵",
+      "en": "Ezomyte_Longbowman",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "艾茲麥砍殺者",
+      "en": "Ezomyte_Cleaver",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "鐵之獄火師",
+      "en": "Iron_Pyromancer",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "骷髏保衛者",
+      "en": "Skeleton_Spriggan",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "德魯伊樹精",
+      "en": "Druidic_Spriggan",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "邪教占卜師",
+      "en": "Cultist_Soothsayer",
+      "family": "艾茲麥",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "法里登長矛女士",
+      "en": "Faridun_Spearwoman",
+      "family": "馬拉克斯",
+      "src": "official",
+      "on": true
+    },
+    {
+      "zh": "法里登標槍士",
+      "en": "Faridun_Javelineer",
+      "family": "馬拉克斯",
+      "src": "official",
+      "on": true
+    },
+    {
+      "zh": "法里登穿刺者",
+      "en": "Faridun_Impaler",
+      "family": "馬拉克斯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "法里登重步兵",
+      "en": "Faridun_Heavy_Infantry",
+      "family": "馬拉克斯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "法里登屠斧",
+      "en": "Faridun_Butcher",
+      "family": "馬拉克斯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "法里登行屍者",
+      "en": "Faridun_Corpse_Strider",
+      "family": "馬拉克斯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "法里登折磨者",
+      "en": "Faridun_Tormentor",
+      "family": "馬拉克斯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "法里登疫源",
+      "en": "Faridun_Plaguebringer",
+      "family": "馬拉克斯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "蝮蛇部落",
+      "en": "Serpent_Clan",
+      "family": "馬拉克斯",
+      "src": "official",
+      "on": true
+    },
+    {
+      "zh": "迷人蝮蛇",
+      "en": "Bewitching_Serpent",
+      "family": "馬拉克斯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "纏鏈龍蜥",
+      "en": "Chained_Chimera",
+      "family": "馬拉克斯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "榮耀戰爭大師",
+      "en": "Honoured_Warmaster",
+      "family": "卡魯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "叉魚者",
+      "en": "Spearfisher",
+      "family": "卡魯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "翠玉長矛女士",
+      "en": "Jade_Spearwoman",
+      "family": "卡魯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "卡魯戰士",
+      "en": "Karui_Warrior",
+      "family": "卡魯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "翠玉戰士",
+      "en": "Jade_Warrior",
+      "family": "卡魯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "黑木爆破手",
+      "en": "Blackbark_Demolisher",
+      "family": "卡魯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "先祖嚮導",
+      "en": "Ancestral_Guide",
+      "family": "卡魯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "原始魂靈",
+      "en": "Primal_Spirit",
+      "family": "卡魯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "拿馬乎劫毀者",
+      "en": "Ngamahu_Ravager",
+      "family": "卡魯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "拿馬乎毀滅者",
+      "en": "Ngamahu_Devastator",
+      "family": "卡魯",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "狡猾活屍",
+      "en": "Skulking_Ghoul",
+      "family": "",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "幽懼之翼",
+      "en": "Winged_Horror",
+      "family": "桑古爾",
+      "src": "official",
+      "on": true
+    },
+    {
+      "zh": "鮮血部眾",
+      "en": "Blood_Horde",
+      "family": "桑古爾",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "鮮血大軍",
+      "en": "Blood_Army",
+      "family": "桑古爾",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "桑古爾龍蜥",
+      "en": "Sanguar_Chimera",
+      "family": "桑古爾",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "詛咒黎明教團．戟兵",
+      "en": "Execratus_Poleaxe",
+      "family": "桑古爾",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "血縛執斧者",
+      "en": "Bloodbound_Axewielder",
+      "family": "桑古爾",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "血縛祭司",
+      "en": "Bloodbound_Priest",
+      "family": "桑古爾",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "血縛軍官",
+      "en": "Bloodbound_Officer",
+      "family": "桑古爾",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "血縛扈從",
+      "en": "Bloodbound_Retinue",
+      "family": "桑古爾",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "血縛士兵",
+      "en": "Bloodbound_Soldier",
+      "family": "桑古爾",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "飛龍蝙蝠",
+      "en": "Wyvern_Bat",
+      "family": "桑古爾",
+      "src": "official",
+      "on": false
+    },
+    {
+      "zh": "法里登",
+      "en": "",
+      "family": "自定义",
+      "src": "custom",
+      "on": true
+    },
+    {
+      "zh": "先祖引",
+      "en": "",
+      "family": "自定义",
+      "src": "custom",
+      "on": false
+    },
+    {
+      "zh": "先祖",
+      "en": "",
+      "family": "自定义",
+      "src": "custom",
+      "on": true
+    },
+    {
+      "zh": "幽",
+      "en": "",
+      "family": "自定义",
+      "src": "custom",
+      "on": true
+    }
+  ]
+}

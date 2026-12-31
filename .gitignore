@@ -1,0 +1,28 @@
+# 运行时与本地产物（不入库）
+__pycache__/
+*.pyc
+build/
+dist/
+release/
+备份/
+logs/
+samples/
+shots/
+icon/
+
+# 可执行文件与临时诊断脚本
+*.exe
+*.bak
+*.bak-*
+units.json.bak*
+_tmp_*.py
+_probe_user.py
+
+# 个人配置：含屏幕绝对坐标与热键，只提交示例
+config.json
+config.sample.json.bak
+clicker_config.json
+
+# 打包中间文件留给 spec / version_info，其它忽略
+!PoeAtlasScout.spec
+!version_info.txt
