@@ -45,6 +45,18 @@
 
 产物：`dist\舆图兵营侦察.exe`（onefile、无控制台、带图标与版本信息）与 `release\` 下的便携包 / zip。
 
+## 版本与回滚
+
+本目录就是一个 git 仓库，远端：[Wujigiegie/poe-atlas-scout](https://github.com/Wujigiegie/poe-atlas-scout)。
+
+- **改前拍快照**：双击 `备份\快照.bat` → 存到 `备份\auto\<时间戳>\`（源码 + `units.json` + 配置文件，只留最近 20 份）。出问题直接从那里把文件拷回来即可。
+- **看历史 / 对比**：`git log --oneline`、`git diff <提交号> -- poe_atlas_scout.py`
+- **只退某个文件**：`git checkout <提交号> -- poe_atlas_scout.py`
+- **整棵树退回某版**：`git reset --hard <提交号>`
+- **手动提交**：双击 `备份\提交.bat`（等价于 `git add -A && git commit`）
+
+`备份\`、`logs\`、`build\`、`dist\`、`release\`、`icon\`、`config.json`、`clicker_config.json` 都不入库（见 `.gitignore`）。
+
 ## 环境
 
 - 实测环境：Windows 11、窗口化全屏 3440×1440、UI 缩放 125%、繁体中文客户端。
